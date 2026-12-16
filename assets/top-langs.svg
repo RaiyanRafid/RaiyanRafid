@@ -11,7 +11,7 @@
     <clipPath id="bar-clip">
       <rect x="25" y="55" width="445" height="8" rx="4" />
     </clipPath>
-    <rect x="25.00" y="55" width="193.34" height="8" fill="#3178c6" /><rect x="218.34" y="55" width="114.32" height="8" fill="#4F5D95" /><rect x="332.66" y="55" width="30.78" height="8" fill="#00ADD8" /><rect x="363.44" y="55" width="27.00" height="8" fill="#f1e05a" /><rect x="390.44" y="55" width="22.16" height="8" fill="#3572A5" /><rect x="412.61" y="55" width="15.67" height="8" fill="#663399" /><rect x="428.28" y="55" width="41.72" height="8" fill="#8b949e" />
+    <rect x="25.00" y="55" width="193.21" height="8" fill="#3178c6" /><rect x="218.21" y="55" width="113.47" height="8" fill="#4F5D95" /><rect x="331.67" y="55" width="30.76" height="8" fill="#00ADD8" /><rect x="362.43" y="55" width="27.04" height="8" fill="#f1e05a" /><rect x="389.48" y="55" width="22.15" height="8" fill="#3572A5" /><rect x="411.62" y="55" width="16.68" height="8" fill="#663399" /><rect x="428.31" y="55" width="41.69" height="8" fill="#8b949e" />
   </g>
   
         <g transform="translate(25, 85)">
@@ -24,7 +24,7 @@
         <g transform="translate(265, 85)">
           <circle cx="5" cy="5" r="4.5" fill="#4F5D95" />
           <text x="16" y="9" fill="#c9d1d9" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12px" font-weight="500">
-            PHP <tspan fill="#8b949e" font-size="11px">(25.7%)</tspan>
+            PHP <tspan fill="#8b949e" font-size="11px">(25.5%)</tspan>
           </text>
         </g>
         
@@ -52,7 +52,7 @@
         <g transform="translate(265, 133)">
           <circle cx="5" cy="5" r="4.5" fill="#663399" />
           <text x="16" y="9" fill="#c9d1d9" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12px" font-weight="500">
-            CSS <tspan fill="#8b949e" font-size="11px">(3.5%)</tspan>
+            CSS <tspan fill="#8b949e" font-size="11px">(3.7%)</tspan>
           </text>
         </g>
         
